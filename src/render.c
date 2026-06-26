@@ -15,7 +15,7 @@
 #define TILE_HP_FILL (TILE_BG_BASE + 10)
 #define TILE_HP_FRAME (TILE_BG_BASE + 11)
 #define BOSS_HP_X 6
-#define BOSS_HP_Y 0
+#define BOSS_HP_Y 1
 #define BOSS_HP_W 25
 #define SPR_COUNT (1 + 1 + MAX_ENEMIES + MAX_PLAYER_SHOTS + MAX_ENEMY_BULLETS)
 
@@ -126,16 +126,20 @@ static void draw_boss_hp_bar(const ShmupState *state)
     u16 emptyAttr = TILE_ATTR_FULL(PAL2, TRUE, FALSE, FALSE, TILE_HP_FRAME);
     u16 fillAttr = TILE_ATTR_FULL(PAL2, TRUE, FALSE, FALSE, TILE_HP_FILL);
 
-    VDP_drawText("BOSS", 1, BOSS_HP_Y);
-
     if (state->boss.active && state->boss.maxHp > 1 && state->boss.phase != BOSS_PHASE_ENTER && state->boss.phase != BOSS_PHASE_DEATH)
     {
+        VDP_drawText("BOSS", 1, BOSS_HP_Y);
         bars = (state->boss.hp > 0) ? ((u32)state->boss.hp * BOSS_HP_W) / state->boss.maxHp : 0;
-    }
 
-    for (i = 0; i < BOSS_HP_W; i++)
+        for (i = 0; i < BOSS_HP_W; i++)
+        {
+            VDP_setTileMapXY(BG_A, i < bars ? fillAttr : emptyAttr, BOSS_HP_X + i, BOSS_HP_Y);
+        }
+    }
+    else
     {
-        VDP_setTileMapXY(BG_A, i < bars ? fillAttr : emptyAttr, BOSS_HP_X + i, BOSS_HP_Y);
+        VDP_drawText("    ", 1, BOSS_HP_Y);
+        VDP_fillTileMapRect(BG_A, TILE_ATTR_FULL(PAL2, TRUE, FALSE, FALSE, TILE_BG_BASE), BOSS_HP_X, BOSS_HP_Y, BOSS_HP_W, 1);
     }
 }
 

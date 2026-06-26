@@ -379,151 +379,151 @@
 0000709a t _empty_hint_callback
 0000709c t VDP_clearTileMap.constprop.0
 000071c2 t VDP_setTileMapDataEx.constprop.0
-000072a2 t VDP_fillTileMapRect.constprop.0
-00007380 t VDP_setHVLatching
-000073c0 t _empty_callback.lto_priv.1
-000073c2 t PSG_reset
-000073fa t SPR_defragVRAM
-00007474 t YM2612_reset
-0000786c t DMA_initEx.constprop.0
-00007900 t PAL_setPalette.constprop.0
-00007924 t PAL_doFadeStep
-00007944 t VDP_drawText
-00007c00 t render_draw.constprop.0
-00009260 t JOY_setSupport
-00009282 t SYS_enableInts
-000092b0 t SYS_disableInts
-000092e2 t Z80_clear
-0000933e t Z80_upload.constprop.0
-000093b6 t Z80_loadDriverInternal.constprop.0
-0000942e t SND_NULL_loadDriver
-00009444 t Z80_init
-000094aa t JOY_update
-00009a0a t VDP_loadTileSet
-00009cd6 t updateMapsAddress
-00009d5c t VDP_setWindowAddress
-00009d9a t VDP_setSpriteListAddress
-00009dc6 t VDP_setPlaneSize.constprop.0
-00009fcc t VDP_resetScreen
-0000a212 t VDP_init
-0000a33a t VDP_waitVBlank.constprop.0
-0000a4c4 t SYS_doVBlankProcessEx.constprop.0.isra.0
-0000a9ea t JOY_reset
-0000b02e t internal_reset
-0000b182 t game_init
-0000b482 T BMP_doVBlankProcess
-0000b48c T VDP_setAutoInc
-0000b4a6 T _start_entry
-0000b844 T _reset_entry
-0000baf8 T MDDBG__SymbolDataPtr
-0000bafc t __ErrorHandler
-0000bafc t MDDBG__ErrorHandler
-0000bc24 t MDDBG__Error_IdleLoop
-0000bc3e t MDDBG__Error_InitConsole
-0000bc4a t MDDBG__Error_MaskStackBoundaries
-0000bcb4 t MDDBG__Error_DrawOffsetLocation
-0000bcb8 t MDDBG__Error_DrawOffsetLocation2
-0000bcbe t MDDBG__Error_DrawOffsetLocation__inj
-0000bd4c t MDDBG__ErrorHandler_SetupVDP
-0000bd82 t MDDBG__ErrorHandler_VDPConfig
-0000bd98 t MDDBG__ErrorHandler_VDPConfig_Nametables
-0000bdd4 t MDDBG__ErrorHandler_ConsoleConfig_Initial
-0000bdd8 t MDDBG__ErrorHandler_ConsoleConfig_Shared
-0000be08 t MDDBG__Str_OffsetLocation_24bit
-0000be11 t MDDBG__Str_OffsetLocation_32bit
-0000be4c t MDDBG__Art1bpp_Font
-0000c146 t MDDBG__GetSymbolByOffset
-0000c460 t MDDBG__FormatString
-0000c53a t MDDBG__Console_Init
-0000c578 t MDDBG__Console_Reset
-0000c57a t MDDBG__Console_InitShared
-0000c5c4 t MDDBG__Console_SetPosAsXY_Stack
-0000c5ca t MDDBG__Console_SetPosAsXY
-0000c5fe t MDDBG__Console_GetPosAsXY
-0000c624 t MDDBG__Console_StartNewLine
-0000c652 t MDDBG__Console_SetBasePattern
-0000c66e t MDDBG__Console_SetWidth
-0000c68c t MDDBG__Console_WriteLine_WithPattern
-0000c68e t MDDBG__Console_WriteLine
-0000c692 t MDDBG__Console_Write
-0000c758 t MDDBG__Console_WriteLine_Formatted
-0000c75c t MDDBG__Console_Write_Formatted
-0000c78c t MDDBG__Decomp1bpp
-0000c7a8 t MDDBG__KDebug_WriteLine_Formatted
-0000c7ac t MDDBG__KDebug_Write_Formatted
-0000c800 t MDDBG__KDebug_FlushLine
-0000c80a t MDDBG__KDebug_WriteLine
-0000c80e t MDDBG__KDebug_Write
-0000c83c t MDDBG__ErrorHandler_ConsoleOnly
-0000c862 t MDDBG__ErrorHandler_ClearConsole
-0000c88c t MDDBG__ErrorHandler_PauseConsole
-0000c8c6 t MDDBG__ErrorHandler_PagesController
-0000c926 t MDDBG__VSync
-0000c960 t MDDBG__ErrorHandler_ExtraDebuggerList
-0000c96c t MDDBG__Debugger_AddressRegisters
-0000c9b8 t MDDBG__Debugger_Backtrace
-0000ca56 T _Bus_Error
-0000ca56 t MDDBG__BusError
-0000ca6a T _Address_Error
-0000ca6a t MDDBG__AddressError
-0000ca82 T _Illegal_Instruction
-0000ca82 t MDDBG__IllegalInstr
-0000caa0 T _Zero_Divide
-0000caa0 t MDDBG__ZeroDivide
-0000cab6 T _Chk_Instruction
-0000cab6 t MDDBG__ChkInstr
-0000cad0 T _Trapv_Instruction
-0000cad0 t MDDBG__TrapvInstr
-0000caec T _Privilege_Violation
-0000caec t MDDBG__PrivilegeViol
-0000cb0a T _Trace
-0000cb0a t MDDBG__Trace
-0000cb1a T _Line_1010_Emulation
-0000cb1a t MDDBG__Line1010Emu
-0000cb36 T _Line_1111_Emulation
-0000cb36 t MDDBG__Line1111Emu
-0000cb52 T _Error_Exception
-0000cb52 t MDDBG__ErrorExcept
-0000cb6c T __udivsi3	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:469
-0000cb6c T __udivsi3_internal	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:469
-0000cb94 t L3	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:486
-0000cb96 t L4	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:487
-0000cbc2 t L5	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:508
-0000cbc4 t L6	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:510
-0000cbc8 T __divsi3	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:547
-0000cbc8 T __divsi3_internal	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:547
-0000cbd6 t L1	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:558
-0000cbe0 t L2	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:567
-0000cbf2 t L3	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:576
-0000cbf8 T __umodsi3	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:585
-0000cc28 T __mulsi3	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:442
-0000cc28 T __mulsi3_internal	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:442
-0000cc4c T __CTOR_LIST__
-0000cc54 T __CTOR_END__
-0000cc54 T __DTOR_LIST__
-0000cc5c T __DTOR_END__
-0000cd6c t palette_data
-0000cd8c t palette_blue
-0000cdac t palette_green
-0000cdcc t palette_red
-0000cdec t palette_grey
-0000ce0c t digits
-0000ced6 t xlt.1
-0000cede t xlt_all.0
-0000ceee t TS_Game
-0000cef8 t ring16
-0000cf38 t sgdk_logo_palette
-0000cf3e T sgdk_logo
-0000cf4c T font_default
-0000cf54 T drv_null
-0000cf90 T __INIT_SECTION__
-0000cf92 T __FINI_SECTION__
-0000cf94 T _etext
-0000cf94 t sgdk_logo_palette_data
-0000cfb4 T stop_xgm
-0000d060 t font_default_data
-0000d2c2 t sgdk_logo_data
-0000d6fc A _stext
+000072a2 t VDP_fillTileMapRect.constprop.1
+0000739c t VDP_setHVLatching
+000073dc t _empty_callback.lto_priv.1
+000073de t PSG_reset
+00007416 t SPR_defragVRAM
+00007490 t YM2612_reset
+00007888 t DMA_initEx.constprop.0
+0000791c t PAL_setPalette.constprop.0
+00007940 t PAL_doFadeStep
+00007960 t VDP_drawText
+00007c1c t render_draw.constprop.0
+000093ba t JOY_setSupport
+000093dc t SYS_enableInts
+0000940a t SYS_disableInts
+0000943c t Z80_clear
+00009498 t Z80_upload.constprop.0
+00009510 t Z80_loadDriverInternal.constprop.0
+00009588 t SND_NULL_loadDriver
+0000959e t Z80_init
+00009604 t JOY_update
+00009b64 t VDP_loadTileSet
+00009e30 t updateMapsAddress
+00009eb6 t VDP_setWindowAddress
+00009ef4 t VDP_setSpriteListAddress
+00009f20 t VDP_setPlaneSize.constprop.0
+0000a126 t VDP_resetScreen
+0000a36c t VDP_init
+0000a494 t VDP_waitVBlank.constprop.0
+0000a61e t SYS_doVBlankProcessEx.constprop.0.isra.0
+0000ab44 t JOY_reset
+0000b188 t internal_reset
+0000b2dc t game_init
+0000b5dc T VDP_setAutoInc
+0000b5f6 T BMP_doVBlankProcess
+0000b600 T _start_entry
+0000b99e T _reset_entry
+0000bc54 T MDDBG__SymbolDataPtr
+0000bc58 t __ErrorHandler
+0000bc58 t MDDBG__ErrorHandler
+0000bd80 t MDDBG__Error_IdleLoop
+0000bd9a t MDDBG__Error_InitConsole
+0000bda6 t MDDBG__Error_MaskStackBoundaries
+0000be10 t MDDBG__Error_DrawOffsetLocation
+0000be14 t MDDBG__Error_DrawOffsetLocation2
+0000be1a t MDDBG__Error_DrawOffsetLocation__inj
+0000bea8 t MDDBG__ErrorHandler_SetupVDP
+0000bede t MDDBG__ErrorHandler_VDPConfig
+0000bef4 t MDDBG__ErrorHandler_VDPConfig_Nametables
+0000bf30 t MDDBG__ErrorHandler_ConsoleConfig_Initial
+0000bf34 t MDDBG__ErrorHandler_ConsoleConfig_Shared
+0000bf64 t MDDBG__Str_OffsetLocation_24bit
+0000bf6d t MDDBG__Str_OffsetLocation_32bit
+0000bfa8 t MDDBG__Art1bpp_Font
+0000c2a2 t MDDBG__GetSymbolByOffset
+0000c5bc t MDDBG__FormatString
+0000c696 t MDDBG__Console_Init
+0000c6d4 t MDDBG__Console_Reset
+0000c6d6 t MDDBG__Console_InitShared
+0000c720 t MDDBG__Console_SetPosAsXY_Stack
+0000c726 t MDDBG__Console_SetPosAsXY
+0000c75a t MDDBG__Console_GetPosAsXY
+0000c780 t MDDBG__Console_StartNewLine
+0000c7ae t MDDBG__Console_SetBasePattern
+0000c7ca t MDDBG__Console_SetWidth
+0000c7e8 t MDDBG__Console_WriteLine_WithPattern
+0000c7ea t MDDBG__Console_WriteLine
+0000c7ee t MDDBG__Console_Write
+0000c8b4 t MDDBG__Console_WriteLine_Formatted
+0000c8b8 t MDDBG__Console_Write_Formatted
+0000c8e8 t MDDBG__Decomp1bpp
+0000c904 t MDDBG__KDebug_WriteLine_Formatted
+0000c908 t MDDBG__KDebug_Write_Formatted
+0000c95c t MDDBG__KDebug_FlushLine
+0000c966 t MDDBG__KDebug_WriteLine
+0000c96a t MDDBG__KDebug_Write
+0000c998 t MDDBG__ErrorHandler_ConsoleOnly
+0000c9be t MDDBG__ErrorHandler_ClearConsole
+0000c9e8 t MDDBG__ErrorHandler_PauseConsole
+0000ca22 t MDDBG__ErrorHandler_PagesController
+0000ca82 t MDDBG__VSync
+0000cabc t MDDBG__ErrorHandler_ExtraDebuggerList
+0000cac8 t MDDBG__Debugger_AddressRegisters
+0000cb14 t MDDBG__Debugger_Backtrace
+0000cbb2 T _Bus_Error
+0000cbb2 t MDDBG__BusError
+0000cbc6 T _Address_Error
+0000cbc6 t MDDBG__AddressError
+0000cbde T _Illegal_Instruction
+0000cbde t MDDBG__IllegalInstr
+0000cbfc T _Zero_Divide
+0000cbfc t MDDBG__ZeroDivide
+0000cc12 T _Chk_Instruction
+0000cc12 t MDDBG__ChkInstr
+0000cc2c T _Trapv_Instruction
+0000cc2c t MDDBG__TrapvInstr
+0000cc48 T _Privilege_Violation
+0000cc48 t MDDBG__PrivilegeViol
+0000cc66 T _Trace
+0000cc66 t MDDBG__Trace
+0000cc76 T _Line_1010_Emulation
+0000cc76 t MDDBG__Line1010Emu
+0000cc92 T _Line_1111_Emulation
+0000cc92 t MDDBG__Line1111Emu
+0000ccae T _Error_Exception
+0000ccae t MDDBG__ErrorExcept
+0000ccc8 T __udivsi3	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:469
+0000ccc8 T __udivsi3_internal	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:469
+0000ccf0 t L3	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:486
+0000ccf2 t L4	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:487
+0000cd1e t L5	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:508
+0000cd20 t L6	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:510
+0000cd24 T __divsi3	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:547
+0000cd24 T __divsi3_internal	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:547
+0000cd32 t L1	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:558
+0000cd3c t L2	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:567
+0000cd4e t L3	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:576
+0000cd54 T __umodsi3	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:585
+0000cd84 T __mulsi3	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:442
+0000cd84 T __mulsi3_internal	/Users/happyelements/marsdev/m68k-gcc-toolchain/gcc-15.2.0/build/m68k-elf/libgcc/../../../libgcc/config/m68k/lb1sf68.S:442
+0000cda8 T __CTOR_LIST__
+0000cdb0 T __CTOR_END__
+0000cdb0 T __DTOR_LIST__
+0000cdb8 T __DTOR_END__
+0000cec8 t palette_data
+0000cee8 t palette_blue
+0000cf08 t palette_green
+0000cf28 t palette_red
+0000cf48 t palette_grey
+0000cf68 t digits
+0000d032 t xlt.1
+0000d03a t xlt_all.0
+0000d04a t TS_Game
+0000d054 t ring16
+0000d094 t sgdk_logo_palette
+0000d09a T sgdk_logo
+0000d0a8 T font_default
+0000d0b0 T drv_null
+0000d0ec T __INIT_SECTION__
+0000d0ee T __FINI_SECTION__
+0000d0f0 T _etext
+0000d0f0 t sgdk_logo_palette_data
+0000d110 T stop_xgm
+0000d1bc t font_default_data
+0000d41e t sgdk_logo_data
+0000d858 A _stext
 e0ff0000 d tile_data
 e0ff0180 D task_sr
 e0ff0182 D task_pc
