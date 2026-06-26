@@ -17,7 +17,7 @@ static const u16 palette_data[16] = {
     RGB3_3_3_TO_VDPCOLOR(3, 3, 3),
     RGB3_3_3_TO_VDPCOLOR(5, 5, 5),
     RGB3_3_3_TO_VDPCOLOR(7, 0, 5),
-    RGB3_3_3_TO_VDPCOLOR(0, 0, 0)
+    RGB3_3_3_TO_VDPCOLOR(7, 7, 7)
 };
 
 const Palette PAL_Game = { 16, (u16 *)palette_data };
