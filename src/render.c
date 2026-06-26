@@ -12,6 +12,11 @@
 #define TILE_PLAYER_SHOT (TILE_BG_BASE + 6)
 #define TILE_ENEMY_BULLET (TILE_BG_BASE + 7)
 #define TILE_MIDBOSS (TILE_BG_BASE + 8)
+#define TILE_HP_FILL (TILE_BG_BASE + 10)
+#define TILE_HP_FRAME (TILE_BG_BASE + 11)
+#define BOSS_HP_X 6
+#define BOSS_HP_Y 0
+#define BOSS_HP_W 25
 #define SPR_COUNT (1 + 1 + MAX_ENEMIES + MAX_PLAYER_SHOTS + MAX_ENEMY_BULLETS)
 
 static char textBuffer[16];
@@ -55,7 +60,6 @@ static void draw_static_hud(void)
     VDP_drawText("LIFE", HUD_X, 7);
     VDP_drawText("BOMB", HUD_X, 9);
     VDP_drawText("BUL", HUD_X, 11);
-    VDP_drawText("BOSS", HUD_X, 14);
 }
 
 static void draw_background(void)
@@ -65,6 +69,8 @@ static void draw_background(void)
     u16 attr2 = TILE_ATTR_FULL(PAL2, FALSE, FALSE, FALSE, TILE_BG_BASE + 2);
 
     VDP_clearPlane(BG_B, TRUE);
+    VDP_fillTileMapRect(BG_A, TILE_ATTR_FULL(PAL2, FALSE, FALSE, FALSE, TILE_BG_BASE), 0, 0, 40, 28);
+
     for (y = 0; y < 28; y++)
     {
         for (x = 0; x < 32; x++)
@@ -113,6 +119,26 @@ void render_init(ShmupState *state)
     draw_static_hud();
 }
 
+static void draw_boss_hp_bar(const ShmupState *state)
+{
+    u8 i;
+    u8 bars = 0;
+    u16 emptyAttr = TILE_ATTR_FULL(PAL2, TRUE, FALSE, FALSE, TILE_HP_FRAME);
+    u16 fillAttr = TILE_ATTR_FULL(PAL2, TRUE, FALSE, FALSE, TILE_HP_FILL);
+
+    VDP_drawText("BOSS", 1, BOSS_HP_Y);
+
+    if (state->boss.active && state->boss.maxHp > 1 && state->boss.phase != BOSS_PHASE_ENTER && state->boss.phase != BOSS_PHASE_DEATH)
+    {
+        bars = (state->boss.hp > 0) ? ((u32)state->boss.hp * BOSS_HP_W) / state->boss.maxHp : 0;
+    }
+
+    for (i = 0; i < BOSS_HP_W; i++)
+    {
+        VDP_setTileMapXY(BG_A, i < bars ? fillAttr : emptyAttr, BOSS_HP_X + i, BOSS_HP_Y);
+    }
+}
+
 static void draw_hud(const ShmupState *state)
 {
     VDP_drawText("        ", HUD_X, 5);
@@ -127,16 +153,7 @@ static void draw_hud(const ShmupState *state)
     VDP_drawText("   ", HUD_X, 12);
     draw_number(HUD_X, 12, bullets_count_enemy(state), 1);
 
-    VDP_drawText("        ", HUD_X, 15);
-    if (state->boss.active && state->boss.maxHp > 1)
-    {
-        u8 bars = (state->boss.hp > 0) ? ((u32)state->boss.hp * 7) / state->boss.maxHp : 0;
-        u8 i;
-        for (i = 0; i < 7; i++)
-        {
-            VDP_drawText(i < bars ? "#" : "-", HUD_X + i, 15);
-        }
-    }
+    draw_boss_hp_bar(state);
 
     if (state->mode == GAME_MODE_TITLE)
     {
