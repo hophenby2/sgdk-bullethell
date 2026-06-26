@@ -42,6 +42,7 @@ void player_update(ShmupState *state, const ShmupInput *input)
             state->player.x = FIX(PLAYER_START_X);
             state->player.y = FIX(PLAYER_START_Y);
             state->player.invulnerable = 120;
+            state->bombs = 3;
         }
         return;
     }
